@@ -290,17 +290,29 @@ st.markdown("""
     margin-bottom: 0.8rem;
 }
 
-section[data-testid="stSidebar"] {
-    background-color: var(--secondary-background-color);
+
+/* Background sidebar dibuat solid dan tidak transparan */
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF !important;
+    color: #262730 !important;
+    opacity: 1 !important;
 }
 
-section[data-testid="stSidebar"] p,
-section[data-testid="stSidebar"] label,
-section[data-testid="stSidebar"] h1,
-section[data-testid="stSidebar"] h2,
-section[data-testid="stSidebar"] h3 {
-    color: var(--text-color);
+/* Background area isi sidebar */
+[data-testid="stSidebarContent"] {
+    background-color: #FFFFFF !important;
+    opacity: 1 !important;
 }
+
+/* Warna tulisan sidebar */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #262730 !important;
+}
+
 
 .footer {
     text-align: center;
