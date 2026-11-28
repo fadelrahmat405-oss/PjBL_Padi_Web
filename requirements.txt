@@ -1,6 +1,6 @@
 
 streamlit==1.67.0
-ultralytics==8.4.215
+ultralytics-opencv-headless==8.4.215
 pandas
 plotly==7.1.0
 Pillow
