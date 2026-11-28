@@ -1,0 +1,28 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database lokal
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Dataset dan hasil training
+datasets/
+runs/
+*.zip
+
+# Notebook
+.ipynb_checkpoints/
+
+# File rahasia
+.streamlit/secrets.toml
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
